@@ -1,0 +1,148 @@
+@charset "utf-8";
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  font-family: "Source Sans 3", sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: #FFFFFF;
+}
+
+header {
+  background-color: #000000;
+  height: auto;
+  padding: 20px 50px;
+  overflow: hidden;
+}
+
+.logo {
+  float: left;
+}
+
+.logo img {
+  width: 70px;
+  height: 70px;
+  margin: 10px;
+}
+
+nav {
+  float: right;
+  margin-top: 20px;
+}
+
+nav a {
+  font-weight: 600;
+  padding: 0 30px;
+  line-height: 70px;
+}
+
+nav a:hover {
+  color: #848484;
+}
+
+.general {
+  text-align: center; 
+}
+
+.general-1,
+.general-2{
+  width: 50%;
+  height: 650px;
+  float: left;
+  box-sizing: border-box;
+}
+
+.general-1 {
+  padding: 90px 100px 90px 100px;
+  background-color: #E1E2E6;
+  height: auto;
+}
+
+.general-2 {
+  background-image: url("../imagenes/cafetradición2.jpg");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 50%;
+  height:620px;
+}
+
+.general-3 {
+  background-image: url("../imagenes/cafetradición1.png");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 50%;
+  height: 520px;
+  float: left;
+}
+
+section::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+h2 {
+  font-size: 55px;
+  line-height: 70px;
+  color: #323337;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 16px;
+  color: #414247;
+  text-transform: uppercase;
+  margin: 0 0 45px 0;
+}
+
+.footer {
+  background-color: #000000;
+  width: 100%;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.footer .informacion {
+  width: 100%;
+  text-align: center;
+}
+
+.footer .link {
+  display: inline-block;
+  width: 30%;
+  vertical-align: top;
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+.informacion .link h3 {
+  text-align: center;
+  padding: 10px;
+  font-size: 17px;
+  color: #FFFFFF;
+  margin-bottom: 15px;
+  font-weight: 800;
+}
+
+ul li a {
+  padding: 10px;
+  font-size: 17px;
+  color: #C5C5C5;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.btn:hover {
+  background-color: #545454;
+}
